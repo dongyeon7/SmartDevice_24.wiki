@@ -37,3 +37,15 @@ ESP32 설정
 
 이런식으로 선택해 주시면 준비가 끝납니다.
 
+LED점등 실습
+---------
+#실습내용
+
+실습내용은 아두이노 프로그램으로 코드를 작성하여 ESP32에 내장되어 있는 LED를 깜빡거리게 점등 시키는 것 입니다.
+
+#코드
+![fweaawef](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/b34b6b78-26e4-4a29-b053-17c3153f7f9d)
+코드는 파일에 있는 예제 blink를 사용하면 됩니다.
+
+![dgsf](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/391d98f8-5718-4c1d-854c-4eef6da64938)
+이런 식으로 나오게 되고 왼쪽 위 화살표를 누르게 되면 정상적으로 led가 점등 되게 됩니다.
