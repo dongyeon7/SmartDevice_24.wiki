@@ -23,6 +23,7 @@ ESP32 설정
 --------
 장치 관리자에 들어가 CP2102 USB to UART Bridge Controller 우클릭 후 드라이버 업데이트를 눌러 다운받은 cp201x드라이버로 업데이트를 하면 됩니다.
 ![fsdafsda](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/dd06c432-2f95-40a0-bd2b-5ba3af368666)
+
 정상적으로 드라이버 업데이트를 시키면 이렇게 뜨게됩니다.
 
 ![ASDF](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/ad2cb197-b6d2-4056-b58c-1c2f69247cec)
