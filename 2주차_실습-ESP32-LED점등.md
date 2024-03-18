@@ -19,6 +19,8 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 ![드라이버](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/83e48cf6-5dec-435b-94d2-32d4c8fb1a83)
 이 사이트에서 마찬가지로 운영체제에 맞는 드라이버를 다운로드 받습니다.
 
+ESP32 설정
+--------
 장치 관리자에 들어가 CP2102 USB to UART Bridge Controller 우클릭 후 드라이버 업데이트를 눌러 다운받은 드라이버로 업데이트를 하면 됩니다.
 
 ![ASDF](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/ad2cb197-b6d2-4056-b58c-1c2f69247cec)
