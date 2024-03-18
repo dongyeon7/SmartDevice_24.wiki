@@ -4,7 +4,7 @@
 * CP210x 드라이버 설치
 * ESP32 설정
 * LED점등 실습
-
+* 후기
 
 아두이노 IDE 설치
 -------
@@ -64,5 +64,8 @@ https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2927a09a-718f-4dac-
 https://github.com/dongyeon7/SmartDevice_24/assets/127084923/4129a38a-0f55-4e3a-b491-9e1f89a80058
 
 후기
+--------
+아두이노에서 코드를 작성하여서 LED점등을 확인하며 코드의 이해도와 esp32에 대한 조작방법을 알게되었습니다. 앞으로 더 많은 실습을 통하여 더 많은 코드에 대해 배워보고 여러 스마트디바이스에 대해 알아보고 싶습니다.
+
 
 
