@@ -50,3 +50,9 @@ LED점등 실습
 
 ![dgsf](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/391d98f8-5718-4c1d-854c-4eef6da64938)
 이런 식으로 나오게 되고 왼쪽 위 화살표를 누르게 되면 정상적으로 led가 점등 되게 됩니다.
+
+
+https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2927a09a-718f-4dac-8fa1-c3810d78a924
+
+
+
