@@ -55,4 +55,14 @@ LED점등 실습
 https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2927a09a-718f-4dac-8fa1-c3810d78a924
 
 
+![fsdsdafdfs](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/db38241f-b757-41ac-a372-67d7aa49b9c0)
+
+![fsdsdafdfs](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/0327fd40-2510-4c9f-a386-f05d0f22d726)
+
+켜지고 꺼지는 시간 사이를 0.5초로 설정하여 보기도 하였습니다.
+
+https://github.com/dongyeon7/SmartDevice_24/assets/127084923/4129a38a-0f55-4e3a-b491-9e1f89a80058
+
+후기
+
 
