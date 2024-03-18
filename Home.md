@@ -1,1 +1,2 @@
-Welcome to the SmartDevice_24 wiki!
+1~8주차[중간고사]
+=================
