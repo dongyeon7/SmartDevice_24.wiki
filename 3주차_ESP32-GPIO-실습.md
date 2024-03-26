@@ -72,4 +72,66 @@ void loop() {
 }
 ```
 
+https://github.com/dongyeon7/SmartDevice_24/assets/127084923/15ad99f2-3662-489d-b5bb-0ebc4487e9cd
+
+버튼으로 led켜기
+
+![315988767-92786d48-c7b4-4afb-b194-e3ff033e119d](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/f03e8341-fdb2-49f1-8bee-58ad5d4eafb9)
+
+```
+const int buttonPin = 33;   // 버튼 핀 번호
+const int ledPin = 4;       // LED 핀 번호
+int buttonState = 0;        // 버튼 상태를 읽기 위한 변수
+
+void setup() {
+  // LED 핀을 출력으로 초기화
+  pinMode(ledPin, OUTPUT);
+  // 푸시버튼 핀을 입력으로 초기화
+  pinMode(buttonPin, INPUT);
+}
+
+void loop() {
+  // 버튼의 상태를 읽기
+  buttonState = digitalRead(buttonPin);
+  // 버튼이 눌렸는지 확인 / 눌렸다면 buttonState는 LOW
+  if (buttonState == LOW) {
+    // LED 켜기
+    digitalWrite(ledPin, HIGH);
+  } else {
+    // LED 끄기
+    digitalWrite(ledPin, LOW);
+  }
+}
+```
+
+https://github.com/dongyeon7/SmartDevice_24/assets/127084923/a4e5e429-3156-4502-89b9-307ae3196c63
+
+가변저항 모듈로 led밝기 조절
+
+![315995942-a2c51c03-222c-4dc8-b574-b7fbe0dbb876](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/4317c0f2-086a-4a97-98c0-d4d0181dc22b)
+
+```
+// 가변저항 모듈은 GPIO 34(아날로그 ADC1_CH6)에 연결
+const int potPin = 34;
+// LED 모듈은 GPIO 4에 연결
+const int ledPin = 4;
+// 가변저항 값을 저장하기 위한 변수
+int potValue = 0;
+
+void setup() {
+  pinMode(potPin, INPUT);
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  // 가변저항 값을 읽음
+  potValue = analogRead(potPin);
+  analogWrite(ledPin, map(potValue, 0, 4095, 0, 255));
+  delay(50);
+}
+```
+
+https://github.com/dongyeon7/SmartDevice_24/assets/127084923/400970f2-958b-4508-a678-340a7c679383
+
+
 
