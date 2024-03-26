@@ -49,12 +49,31 @@ void loop() {
 https://github.com/dongyeon7/SmartDevice_24/assets/127084923/f5eb92c6-22f8-4c5a-a2f4-0d0c5c11da7f
 
 LED PIN 점멸 (아날로그 출력)
-
-![315052767-f850c524-1693-46c4-a3d3-c1b66f2c461c](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/791b2315-d4b1-40ad-b51b-b44a83d0db9f)
-
+![315052767-f850c524-1693-46c4-a3d3-c1b66f2c461c](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/5b24c599-4749-4c60-8e25-7df1a7672f1f)
 
 
+<pre>
+<code>
+const int ledPin = 4; // LED 핀 번호
 
-https://github.com/dongyeon7/SmartDevice_24/assets/127084923/bded848f-d76a-4cf2-94a5-f90272029c25
+void setup() {
+  pinMode(ledPin, OUTPUT);  // LED 핀을 출력으로 초기화
+}
+
+void loop() {
+  for (int i = 0; i <= 255; i++) {
+    // PWM으로 LED 밝기 변경
+    analogWrite(ledPin, i);
+    delay(15);
+  }
+  // LED 밝기 감소
+  for (int i = 255; i>= 0; i --) {
+    // PWM으로 LED 밝기 변경
+    analogWrite(ledPin, i);
+    delay(15);
+  }
+}
+<pre>
+<code>
 
 
