@@ -17,8 +17,33 @@
 ESP32 설명
 ![316822822-270ee2db-60d4-42cd-b78b-365412ae7160](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/8d81c7e2-2137-40ef-9727-342fafe92fa5)
 
-GPIO(General Purpose Input Output)
-1. ESP32 칩은 다양한 기능을 가진 48핀과 함께 제공된다.
-2. DOIT ESP32 DEVKIT V1의 경우 30개의 핀이 노출되어 사용 가능하다.
-3. ESP32 Devkit은 EN, VIN, 3V3, GND핀 및 입력 전용핀(34, 35, 36, 39)을 제외한 모든 핀을 디지털 출력 및 아날로그 출력으로 사용할 수 있다.
-4. 아두이노와 동일하게 PWM출력을 지원하며, 추가로 DAC(Digital-to-Analog Converter)를 지원한다.
+1. GPIO(General Purpose Input Output)
+2. ESP32 칩은 다양한 기능을 가진 48핀과 함께 제공된다.
+3. DOIT ESP32 DEVKIT V1의 경우 30개의 핀이 노출되어 사용 가능하다.
+4. ESP32 Devkit은 EN, VIN, 3V3, GND핀 및 입력 전용핀(34, 35, 36, 39)을 제외한 모든 핀을 디지털 출력 및 아날로그 출력으로 사용할 수 있다.
+5. 아두이노와 동일하게 PWM출력을 지원하며, 추가로 DAC(Digital-to-Analog Converter)를 지원한다.
+
+실습
+----------
+LED PIN 점멸 (디지털 출력)
+![315052767-f850c524-1693-46c4-a3d3-c1b66f2c461c](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2d0330bd-b87a-47e7-8c9a-5b846c285b87)
+
+<pre>
+<code>
+const int ledPin = 4;  // LED 핀 번호 설정
+
+void setup() {
+  // LED 핀을 출력으로 초기화
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(ledPin, HIGH); // ledPin에 HIGH값 쓰기
+  delay(1000);                // 1초 대기
+  digitalWrite(ledPin, LOW);  // ledPin에 LOW값 쓰기
+  delay(1000);                // 1초 대기
+}
+<pre>
+<code>
+
+
