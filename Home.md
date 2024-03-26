@@ -7,3 +7,7 @@
 2주차: [ESP32 내장LED 점등 실습][link2]
 
 [link2]: https://github.com/dongyeon7/SmartDevice_24/wiki/2%EC%A3%BC%EC%B0%A8_%EC%8B%A4%EC%8A%B5-ESP32-LED%EC%A0%90%EB%93%B1
+
+3주차: [ESP32 GPIO 실습][link3]
+
+[link3]: https://github.com/dongyeon7/SmartDevice_24/wiki/3%EC%A3%BC%EC%B0%A8_ESP32-GPIO-%EC%8B%A4%EC%8A%B5
