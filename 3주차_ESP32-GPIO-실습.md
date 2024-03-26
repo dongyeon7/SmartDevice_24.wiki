@@ -28,7 +28,7 @@ ESP32 설명
 LED PIN 점멸 (디지털 출력)
 ![315052767-f850c524-1693-46c4-a3d3-c1b66f2c461c](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2d0330bd-b87a-47e7-8c9a-5b846c285b87)
 
-`
+``
 const int ledPin = 4;  // LED 핀 번호 설정
 
 void setup() {
@@ -41,7 +41,8 @@ void loop() {
   delay(1000);                // 1초 대기
   digitalWrite(ledPin, LOW);  // ledPin에 LOW값 쓰기
   delay(1000);                // 1초 대기
-}`
+}
+``
 
 https://github.com/dongyeon7/SmartDevice_24/assets/127084923/f5eb92c6-22f8-4c5a-a2f4-0d0c5c11da7f
 
@@ -49,7 +50,7 @@ LED PIN 점멸 (아날로그 출력)
 ![315052767-f850c524-1693-46c4-a3d3-c1b66f2c461c](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/5b24c599-4749-4c60-8e25-7df1a7672f1f)
 
 
-`
+``
 const int ledPin = 4; // LED 핀 번호
 
 void setup() {
@@ -68,6 +69,7 @@ void loop() {
     analogWrite(ledPin, i);
     delay(15);
   }
-}`
+}
+``
 
 
