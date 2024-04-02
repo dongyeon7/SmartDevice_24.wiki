@@ -14,4 +14,4 @@
 
 4주차 : [블루투스 송신 실습][link4]
 
-[link5]: https://github.com/dongyeon7/SmartDevice_24/wiki/4%EC%A3%BC%EC%B0%A8_%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EC%86%A1%EC%8B%A0-%EC%8B%A4%EC%8A%B5
+[link4]: https://github.com/dongyeon7/SmartDevice_24/wiki/4%EC%A3%BC%EC%B0%A8_%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EC%86%A1%EC%8B%A0-%EC%8B%A4%EC%8A%B5
