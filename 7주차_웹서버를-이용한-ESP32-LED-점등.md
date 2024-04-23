@@ -149,6 +149,10 @@ void setup(){
 void loop() {
 }
 ```
+![fas](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/73a0fd88-4ddc-49ea-aa94-f3d46e853bfe)
+![afsdsdfa](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/cb869f12-844f-4c8e-bf85-0d80f2851d8f)
+![KakaoTalk_20240423_230400971](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/b6724903-c550-4a77-98f4-599e2f78f700)
+
 
 ## LED점등 2
 
