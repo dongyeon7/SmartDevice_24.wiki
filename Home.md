@@ -19,3 +19,7 @@
 5주차 : [웹 서버 실습][link5]
 
 [link5]: https://github.com/dongyeon7/SmartDevice_24/wiki/5%EC%A3%BC%EC%B0%A8_%EC%9B%B9-%EC%84%9C%EB%B2%84-%EC%8B%A4%EC%8A%B5
+
+7주차 : [웹서버를 이용한 ESP32 LED점등][link7]
+
+[link7]: https://github.com/dongyeon7/SmartDevice_24/wiki/7%EC%A3%BC%EC%B0%A8_%EC%9B%B9%EC%84%9C%EB%B2%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-ESP32-%EC%A0%90%EB%93%B1
