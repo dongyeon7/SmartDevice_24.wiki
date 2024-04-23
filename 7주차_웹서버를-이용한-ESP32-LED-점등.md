@@ -23,6 +23,9 @@ IP는 (Internet Protocol)의 약자이다. <br>인터넷에 연결되어 있는 
 
 # ESP 실습
 
+![fasd](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/251c0b1a-49b6-47e0-a7ec-05cbdc91330a)
+시작하기에 앞서 ESPAsyncWebSrv 를 다운받아야한다.
+
 ## LED점등 1
 
 이 코드는 웹 페이지에 있는 버튼을 누를 때마다 Wifi로 ESP32 보드에 있는 LED를 점등시킨다.
