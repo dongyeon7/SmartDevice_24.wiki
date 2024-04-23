@@ -33,8 +33,8 @@ IP는 (Internet Protocol)의 약자이다. <br>인터넷에 연결되어 있는 
 #include <AsyncTCP.h>
 #include <ESPAsyncWebSrv.h>
 
-const char* ssid = "WEBSERVER";
-const char* password = "20240403";
+const char* ssid = "dongdong0713";
+const char* password = "12341234";
 
 // 현재 출력 상태를 저장하는 보조 변수
 String output2State = "off";
@@ -148,3 +148,76 @@ void loop() {
 ```
 
 ## LED점등 2
+
+이코드는 웹주소 끝에 명령어를 사용하여 점등방식을 바꾸는 코드이다.
+
+```
+#include <WiFi.h>
+#include <ESPAsyncWebServer.h>
+#include <AsyncTCP.h>
+
+const char* ssid = "dongdong0713";          // WiFi 네트워크 이름
+const char* password = "12341234";  // WiFi 비밀번호
+
+String output2State = "off";  // GPIO 핀의 초기 상태
+const int output2 = 2;        // GPIO 핀 번호
+
+AsyncWebServer server(80);    // 서버 포트 설정
+
+void handleRoot(AsyncWebServerRequest *request) {
+  String message = "GPIO 2 state: " + output2State;
+  request->send(200, "text/plain", message);
+}
+
+void handleGpioOn(AsyncWebServerRequest *request) {
+  Serial.println("GPIO 2 ON");
+  output2State = "on";
+  digitalWrite(output2, HIGH);
+  String message = "GPIO 2 changed: ON";
+  request->send(200, "text/plain", message);
+}
+
+void handleGpioOff(AsyncWebServerRequest *request) {
+  Serial.println("GPIO 2 OFF");
+  output2State = "off";
+  digitalWrite(output2, LOW);
+  String message = "GPIO 2 changed: OFF";
+  request->send(200, "text/plain", message);
+}
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(output2, OUTPUT);
+  digitalWrite(output2, LOW);
+
+  // WiFi에 연결
+  WiFi.begin(ssid, password);
+  Serial.print("WiFi 연결 중");
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  Serial.println("");
+  Serial.println("연결된 WiFi 네트워크: " + String(ssid));
+  Serial.println("IP 주소: " + WiFi.localIP().toString());
+
+  // 루트 경로 설정
+  server.on("/", HTTP_GET, handleRoot);
+
+  // GPIO 핀 ON 설정 경로
+  server.on("/2/on", HTTP_GET, handleGpioOn);
+
+  // GPIO 핀 OFF 설정 경로
+  server.on("/2/off", HTTP_GET, handleGpioOff);
+
+  server.begin();  // 웹 서버 시작
+}
+
+void loop() {
+  // 메인 코드에 특별한 실행 로직이 없는 경우 loop()는 비워둘 수 있습니다.
+}
+```
+이후 자신의 아이피 주소로 들어가면 GPIO2 현재 상태: off 라고 나와있는데 <br>웹주소창 뒤에 /2/on 을 입력하면 LED가 켜지고 /2/off를 입력하면 LED가 꺼진다 
+
+# 후기
+웹페이지를 이용하여 ESP32를 제어하는 것이 신기하였고 다른 사물들도 어떻게 제어할 수 있는지 궁금해졌다. ip에 대해 더 알게된 시간이었다.
