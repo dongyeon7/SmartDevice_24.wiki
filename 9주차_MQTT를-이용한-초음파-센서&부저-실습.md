@@ -201,6 +201,8 @@ void loop (){
 }
 ```
 
+https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2678fd34-3004-4174-b912-bd94b5b2746c
+
 
 
 
