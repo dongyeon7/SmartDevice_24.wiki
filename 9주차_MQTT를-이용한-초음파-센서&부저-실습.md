@@ -71,8 +71,8 @@ void loop() {
 코드
 
 ```
-#include           //Wi-Fi 연결 관련 라이브러리
-#include   //MQTT 프로토콜을 사용하기 위한 라이브러리
+#include <WiFi.h>          //Wi-Fi 연결 관련 라이브러리
+#include <PubSubClient.h>  //MQTT 프로토콜을 사용하기 위한 라이브러리
 
 // 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
 const char* ssid = "Your_SSID";          // 사용하는 WiFi 네트워크 이름 (SSID)
