@@ -2,6 +2,7 @@
 * 정의
 * 초음파 센서 거리 측정
 * MQTT 초음파 센서값 서버 연결
+* 능동 부저 실습
 
 # 정의
 
@@ -176,5 +177,31 @@ float readUltrasonicSensor() {
   return distance;
 }
 ```
+![faeefa](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/80b0beaf-6318-4eb0-bb55-5161bca8cb35)
+![eqfqefqfe](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/cb55aca4-572d-4b81-b01e-1eef476438b3)
+![dfsadsf](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/9c8824d5-6f40-48ea-8ca0-3f2708ac2483)
+
+# 능동 부저 실습
+
+![dfsaadfdfaadf](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/5b09570d-a355-4ebc-9756-26e03675f2a9)
+
+코드
+```
+const int buzzerPin = 2; //led 핀 번호 설절
+ 
+void setup (){
+  pinMode (buzzerPin,OUTPUT );//buzzerPin 을 출력으로 설정
+}
+ 
+void loop (){
+  digitalWrite (buzzerPin, HIGH ); //buzzerPin 에 HIGH 값 쓰기
+  delay (500 ); // 0.5 초 기다리기
+  digitalWrite (buzzerPin, LOW ); //buzzerPin 에 LOW 값 쓰기
+  delay (1000 ); // 1 초 기다리기
+}
+```
+
+
+
 
 
