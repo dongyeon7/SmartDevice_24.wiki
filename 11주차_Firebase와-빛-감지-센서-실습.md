@@ -24,5 +24,7 @@ https://firebase.google.com/?hl=ko 주소로 들어간다.
 ![3](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/4e103143-6e15-47e2-8cb9-ee9bb3a283ef)
 ![4](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/efe95a1a-268f-4567-9c32-601896ff40ac)
 ![5인증등록](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/a4d4237a-d5b9-4474-86da-01ad2cb2e6c6)
+*API코드*
 ![6](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/62396223-8fe8-4382-b672-d93bd6832090)
+코드 실행전 라이브러리 매니저를 설치해준다.
 ![7](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/a52c6ac5-a9e5-4336-b70d-c92622400643)
