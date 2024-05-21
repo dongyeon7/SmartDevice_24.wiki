@@ -311,7 +311,7 @@ void loop() {
 코드를 실행하면
 ![rasdf](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/d61b1646-d534-4577-b4b4-541a610b2ee6)
 
-<br>room1 폴더에 60초마다 새로운 노드를 생성하게 된다.<br>
+<br> room1폴더에 60초마다 새로운 노드를 생성하게 된다.
 
 # 빛 센서 값 변화량 실시간 표시 앱 만들기
 
@@ -471,6 +471,7 @@ void loop() {
 <script>태그에 아까 앱 생성때 복사한 코드를 입력한다.
 
 index.html로 이름을 바꾸고 실행시키면
+
 ![waeffweafwea](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/932977c2-9197-4978-93f1-7045e30ea35e)
 
 
