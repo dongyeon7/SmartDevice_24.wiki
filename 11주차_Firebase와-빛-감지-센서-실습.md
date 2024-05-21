@@ -147,3 +147,27 @@ else {
   }
 }
 ```
+
+Firebase Realtime DataBase에 들어가 ledState값을 0이나 1로 변경하며 led가 켜지고 꺼지는지 확인할 수 있다.
+
+# 빛 감지 센서 값 읽기
+![사진](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/c5d8d619-ed78-4eb2-a032-9501342d0b0a)
+코드
+```
+int sensorPin = 34;
+int value = 0;
+
+void setup() {
+  Serial.begin(115200);
+}
+
+void loop() {
+  value = analogRead(sensorPin);
+
+  Serial.println(value);
+
+  delay(500);
+}
+```
+빛을 인식하여 그래프가 나오게 된다
+![차트](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/d4e6a24b-37af-4642-9d36-2fc5b52a57b4)
