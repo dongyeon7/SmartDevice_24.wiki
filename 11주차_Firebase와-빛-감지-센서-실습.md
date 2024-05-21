@@ -10,8 +10,19 @@
 
 여러 사람에 의해 공유되어 사용될 목적으로 통합하여 관리되는 데이터의 집합을 말한다. 자료항목의 중복을 없애고 자료를 구조화하여 저장함으로써 자료 검색과 갱신의 효율을 높인다. 현대적인 의미의 데이터베이스 개념을 확립한 사람은 당시 제너럴일렉트릭사에 있던 C.바크만으로 그는 1963년 IDS(Integrated Data Store)라는 데이터베이스 관리시스템을 만들었다.
 
-데이터 저장: 데이터베이스를 사용하여 장치에서 생선된 데이터 저장, 데이터 장기적으로 보존하고 분석, 추세 식별 및 장치 성능 모니터링에 활용<br>
-데이터 공유: 장치 간 데이터를 공유하여 상호 작용 가능<br>
-데이터 분석: 데이터 분석 결과를 바탕으로 장치 성능 개선 가능<br>
-데이터 보안: 무단 액세스, 사용, 공개, 중단, 수정 또는 파괴로부터 데이터를 보호<br>
-데이터 백업: 정기적인 백업을 통해 데이터 손실 방지, 중요한 정보를 복구할 수 있는 안정성
+-데이터 저장: 데이터베이스를 사용하여 장치에서 생선된 데이터 저장, 데이터 장기적으로 보존하고 분석, 추세 식별 및 장치 성능 모니터링에 활용<br>
+-데이터 공유: 장치 간 데이터를 공유하여 상호 작용 가능<br>
+-데이터 분석: 데이터 분석 결과를 바탕으로 장치 성능 개선 가능<br>
+-데이터 보안: 무단 액세스, 사용, 공개, 중단, 수정 또는 파괴로부터 데이터를 보호<br>
+-데이터 백업: 정기적인 백업을 통해 데이터 손실 방지, 중요한 정보를 복구할 수 있는 안정성
+
+# Firebase 등록
+
+https://firebase.google.com/?hl=ko 주소로 들어간다.
+![1](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/e37f0411-04f6-485f-aba4-8e1c27877150)
+![2](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/7a2f2629-bc99-4dbd-9195-3918ca621cf8)
+![3](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/4e103143-6e15-47e2-8cb9-ee9bb3a283ef)
+![4](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/efe95a1a-268f-4567-9c32-601896ff40ac)
+![5인증등록](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/a4d4237a-d5b9-4474-86da-01ad2cb2e6c6)
+![6](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/62396223-8fe8-4382-b672-d93bd6832090)
+![7](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/a52c6ac5-a9e5-4336-b70d-c92622400643)
