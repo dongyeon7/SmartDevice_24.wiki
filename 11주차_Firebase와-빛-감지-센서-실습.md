@@ -469,9 +469,8 @@ void loop() {
 </html>
 ```
 <script>태그에 아까 앱 생성때 복사한 코드를 입력한다.
+index.html로 이름을 바꾸고 실행시키면 나온다.
+![표시](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/ce599aee-6ad1-43c8-8221-ab970918c76b)
 
-index.html로 이름을 바꾸고 실행시키면
-
-![asdf](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/e870aced-7031-43a7-be48-c2dd50946a08)
 
 
