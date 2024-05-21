@@ -472,6 +472,5 @@ void loop() {
 
 index.html로 이름을 바꾸고 실행시키면
 
-![waeffweafwea](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/932977c2-9197-4978-93f1-7045e30ea35e)
-
+![표시](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/fc6a9fb2-913a-481f-a3f6-bdb907474612)
 
