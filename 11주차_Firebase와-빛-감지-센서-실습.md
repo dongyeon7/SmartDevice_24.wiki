@@ -29,7 +29,7 @@ https://firebase.google.com/?hl=ko 주소로 들어간다.
 <br>코드 실행전 라이브러리 매니저를 설치해준다. <br>
 ![7](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/a52c6ac5-a9e5-4336-b70d-c92622400643)
 
-##코드 
+## 코드 
 ```
 #include <WiFi.h>
 #include <FirebaseESP32.h>
