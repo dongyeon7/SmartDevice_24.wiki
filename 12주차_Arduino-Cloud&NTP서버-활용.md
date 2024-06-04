@@ -96,4 +96,9 @@ void onLedStateChange()  { // 아두이노 클라우드의 대시보드에서 le
   else {
     digitalWrite(led_pin, LOW); // led 끄기
   }
-}```
+}
+```
+
+![code](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/b5863dba-c0b8-4c84-9339-c07468b17c10)
+
+
