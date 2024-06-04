@@ -26,6 +26,8 @@ API(application programming interface 애플리케이션 프로그래밍 인터�
 
 ![인증키](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/fdc7f03e-cdb6-4da8-b179-01d96d8ac8dc)
 
+![데이터](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/f06deffb-b525-4ab4-b2c7-d954a3bac87c)
+
 ## 회로
 
 ![334676357-c3dda404-6a30-4a7c-b4b9-798b679cb8cd](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/e03adb20-95d4-4259-ad36-5df02df303b1)
