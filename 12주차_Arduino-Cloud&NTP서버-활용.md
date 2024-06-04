@@ -36,6 +36,6 @@ esp32로 설정한다.
 ## 네트워크 설정
 
 Network 에서 Configure 클릭<br>
-![4](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2c2a3e9a-f99e-4e19-9277-5a2a87bdd050)
+![4](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2c2a3e9a-f99e-4e19-9277-5a2a87bdd050)<br>
 와이파이 아이디와 비번, 아까 복사해둔 스크릿코드를 입력한다.
 
