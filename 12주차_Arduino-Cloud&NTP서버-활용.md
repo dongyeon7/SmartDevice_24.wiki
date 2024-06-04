@@ -109,4 +109,10 @@ Dashboard 탭에서 CREATE DASHBOARD를 들어가서 add를 눌러 위젯을 추
 switch 위젯으로 led_state를 제어할 수 있고 chart 위젯으로 temperature차트를 확인 할 수 있다.
 ![result](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/30065f78-8959-421d-9197-1d20558fe05c)
 
+# OLED 디스플레이 문자 출력 실습
+
+## 회로
+<img width="295" alt="333268934-56f514db-d929-411c-98c9-9bf2349bdc7c" src="https://github.com/dongyeon7/SmartDevice_24/assets/127084923/e3f71564-6e0d-4b8e-b5a1-b9109ae0bffe">
+
+<b>Adafruit_SSD1306', 'Adafruit_GFX 를 라이브러리에서 설치 해준다.</b>
 
