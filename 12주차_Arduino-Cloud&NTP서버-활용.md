@@ -162,7 +162,8 @@ void loop() {
 ```
 <b>결과</b>
 
-![KakaoTalk_20240605_014837347](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/b4baa026-fe43-48fa-a8e7-0bc3255226d1)
+![1](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/e8fed7c0-079c-4cac-824b-b8a25c3107d1)
+
 
 # OLED 디지털 시계 실습
 
@@ -283,3 +284,4 @@ void loop() {
   delay(1000);
 }
 ```
+![2](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/6056eee2-878e-4851-97fd-3480923f5ba8)
