@@ -34,3 +34,7 @@
 10주차 : [MQTT를 이용한 초음파 센서&부저 실습][link10]
 
 [link10]: https://github.com/dongyeon7/SmartDevice_24/wiki/10%EC%A3%BC%EC%B0%A8_MQTT%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%B4%88%EC%9D%8C%ED%8C%8C-%EC%84%BC%EC%84%9C&%EB%B6%80%EC%A0%80-%EC%8B%A4%EC%8A%B5
+
+11주차 : []
+
+[link11]: https://github.com/dongyeon7/SmartDevice_24/wiki/11%EC%A3%BC%EC%B0%A8_Firebase%EC%99%80-%EB%B9%9B-%EA%B0%90%EC%A7%80-%EC%84%BC%EC%84%9C-%EC%8B%A4%EC%8A%B5
