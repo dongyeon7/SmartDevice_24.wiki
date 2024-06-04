@@ -41,5 +41,59 @@ Network 에서 Configure 클릭<br>
 
 # 아두이노 클라우드를 통한 LED와 온도 모듈 제어
 
+## 회로
 <img width="413" alt="333249840-7f06271e-34b2-4c39-9b74-0b04f04274af" src="https://github.com/dongyeon7/SmartDevice_24/assets/127084923/aa34f3ee-b6da-427a-8423-819543929bf1">
 
+## 코드
+
+```
+#include "thingProperties.h"
+#include "DHT.h"
+
+int led_pin = 23; // led 핀 번호
+int dh11_pin = 13; // DHT11 센서 핀 번호
+
+DHT dht(dh11_pin, DHT11);
+
+void setup() {
+  pinMode(led_pin, OUTPUT); // led 핀 출력 모드로 설정
+  dht.begin(); // DHT 센서 초기화
+  Serial.begin(9600);
+  delay(1500);
+
+  initProperties();
+
+  // Arduino Cloud와 연결
+  ArduinoCloud.begin(ArduinoIoTPreferredConnection);
+
+  setDebugMessageLevel(2);
+  ArduinoCloud.printDebugInfo();
+}
+
+void loop() {
+  ArduinoCloud.update();
+
+  temperature = dht.readTemperature(); // temperature 값을 클라우드에 업데이트
+
+  if (isnan(temperature)) {
+    Serial.println(F("Failed to read from DHT sensor!"));
+    return;
+  }
+
+  Serial.print(F("Temperature: "));
+  Serial.println(temperature);
+
+  delay(1000);
+}
+
+void onLedStateChange()  { // 아두이노 클라우드의 대시보드에서 led_state 값을 변경하면 'onLedStateChange()' 호출
+
+  Serial.print("LED state is changed : ");
+  Serial.println(led_state);
+  if (led_state) {
+    digitalWrite(led_pin, HIGH); // led 켜기
+  }
+  else {
+    digitalWrite(led_pin, LOW); // led 끄기
+  }
+}```
