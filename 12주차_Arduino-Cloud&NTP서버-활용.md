@@ -39,3 +39,7 @@ Network 에서 Configure 클릭<br>
 ![4](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/2c2a3e9a-f99e-4e19-9277-5a2a87bdd050)<br>
 와이파이 아이디와 비번, 아까 복사해둔 스크릿코드를 입력한다.
 
+# 아두이노 클라우드를 통한 LED와 온도 모듈 제어
+
+<img width="413" alt="333249840-7f06271e-34b2-4c39-9b74-0b04f04274af" src="https://github.com/dongyeon7/SmartDevice_24/assets/127084923/aa34f3ee-b6da-427a-8423-819543929bf1">
+
