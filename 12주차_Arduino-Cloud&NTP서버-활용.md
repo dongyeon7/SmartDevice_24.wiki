@@ -116,3 +116,52 @@ switch 위젯으로 led_state를 제어할 수 있고 chart 위젯으로 tempera
 
 <b>Adafruit_SSD1306', 'Adafruit_GFX 를 라이브러리에서 설치 해준다.</b>
 
+## 코드
+
+```
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+
+#define SCREEN_WIDTH 128
+#define SCREEN_HEIGHT 32
+
+Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
+
+void setup() {
+    Serial.begin(9600);
+
+    // OLED 디스플레이 초기화
+    if (!display.begin(SSD1306_SWITCHCAPVCC, 0x3C)) {
+        Serial.println("SSD1306 오류");
+        while (true);
+    }
+
+    // OLED 디스플레이 클리어
+    display.clearDisplay();
+}
+
+void loop() {
+    // "Hello, World!"를 크기가 다른 두 개의 텍스트로 표시
+    display.clearDisplay();
+    
+    // 크기 6의 폰트로 텍스트 표시
+    display.setTextSize(1);
+    display.setTextColor(WHITE);
+    display.setCursor(0, 0);
+    display.println("Hello, World!");
+
+    // 크기 8의 폰트로 텍스트 표시
+    display.setTextSize(2);
+    display.setTextColor(WHITE);
+    display.setCursor(0, 15);
+    display.println("Hello, World");
+
+    display.display();
+    delay(2000);
+}
+```
+<b>결과</b>
+
+![KakaoTalk_20240605_014837347](https://github.com/dongyeon7/SmartDevice_24/assets/127084923/b4baa026-fe43-48fa-a8e7-0bc3255226d1)
+
+
