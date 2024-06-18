@@ -46,3 +46,7 @@
 13주차 : [API를 이용한 oled실습][link13]
 
 [link13]: https://github.com/dongyeon7/SmartDevice_24/wiki/13%EC%A3%BC%EC%B0%A8_API%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-oled%EC%8B%A4%EC%8A%B5
+
+14주차 : [토양센서값 카카오톡 전송][link14]
+
+[link14]: https://github.com/dongyeon7/SmartDevice_24/wiki/14%EC%A3%BC%EC%B0%A8_%ED%86%A0%EC%96%91%EC%84%BC%EC%84%9C%EA%B0%92-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1-%EC%A0%84%EC%86%A1
