@@ -51,6 +51,3 @@
 
 [link14]: https://github.com/dongyeon7/SmartDevice_24/wiki/14%EC%A3%BC%EC%B0%A8_%ED%86%A0%EC%96%91%EC%84%BC%EC%84%9C%EA%B0%92-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1-%EC%A0%84%EC%86%A1
 
-15주차 : [json 실습][link15]
-
-[link15]: https://github.com/dongyeon7/SmartDevice_24/wiki/15%EC%A3%BC%EC%B0%A8_json-%EC%8B%A4%EC%8A%B5
